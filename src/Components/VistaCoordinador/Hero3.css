@@ -1,0 +1,22 @@
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgb(207, 170, 1), rgb(82, 73, 3));
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text{
+    text-align: center;
+    max-width: 800px;
+}
+
+.hero-text h1{
+    font-size: 40px;
+    font-weight: 600;
+    padding-bottom: 3%;
+}
