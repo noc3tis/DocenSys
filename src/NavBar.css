@@ -1,8 +1,11 @@
 nav{
+    height: 70px;
+    display: flex;
+    align-items: center; 
     width: 100%;
-    /*background: #333;*/
-    color: #ffff;
-    padding: 4px, 0;
+    background: rgba(255, 255, 255, 0.95); 
+    color: #333; 
+    padding: 15px 5%;
     position: fixed;
     top: 0;
     left: 0;
@@ -10,13 +13,33 @@ nav{
     align-items: center;
     justify-content: space-between;
     z-index: 10;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); 
+    padding: 15px 5%;
+}
+
+nav ul {
+    display: flex;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #0069d9; 
+    margin-left: 20px;
 }
 
 nav ul li{
     display: inline-block;
     list-style: none;
-    margin: 5px 20px;
+    margin: 0 15px; 
     font-size: 16px;
+    font-weight: 500; 
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+nav ul li:hover {
+    color: #0069d9; 
 }
 
 @media (max-width:768px) {

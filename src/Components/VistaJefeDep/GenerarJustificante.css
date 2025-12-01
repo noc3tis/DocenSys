@@ -1,0 +1,84 @@
+.justificante-container {
+    padding: 60px 5%;
+    width: 100%;
+    margin-top: 70px;
+    min-height: calc(100vh - 70px);
+    padding-top: 50px;
+    background-image: url('../../assets/justificante.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: "Outfit", sans-serif;
+}
+
+.justificante-container h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.2em;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.justificante-form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+    resize: vertical; /* Permitir redimensionar verticalmente el área de texto */
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #0069d9;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 105, 217, 0.2);
+}
+
+/* Estilo para el botón de Generar */
+.btn-generar {
+    width: 100%;
+    padding: 15px;
+    background-color: #0069d9;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-generar:hover {
+    background-color: #0056b3;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.btn-generar:active {
+    transform: scale(0.98);
+}
