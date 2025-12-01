@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { jsPDF } from 'jspdf';
 import './GenerarJustificante.css';
+import NavBar2 from './NavBar2';
 
 const GenerarJustificante = () => {
     const [justificanteData, setJustificanteData] = useState({
@@ -18,6 +19,7 @@ const GenerarJustificante = () => {
     };
 
     const generarPDF = () => {
+        
         const doc = new jsPDF();
 
         // --- contenido del justificante ---
@@ -64,12 +66,14 @@ const GenerarJustificante = () => {
     };
 
     return (
+        
         <div className="justificante-container">
-            <h2>Generar Justificante Oficial</h2>
+        <NavBar2></NavBar2>
+            <h2>Generar justificante oficial</h2>
             <form className="justificante-form" onSubmit={handleSubmit}>
                 
                 <div className="form-group">
-                    <label htmlFor="nombreProfesor">Nombre Completo del Profesor:</label>
+                    <label htmlFor="nombreProfesor">Nombre completo del profesor:</label>
                     <input
                         type="text"
                         id="nombreProfesor"
@@ -81,7 +85,7 @@ const GenerarJustificante = () => {
                 </div>
 
                 <div className="form-group">
-                    <label htmlFor="periodo">Periodo de Justificación (Fechas):</label>
+                    <label htmlFor="periodo">Periodo de justificación (Fechas):</label>
                     <input
                         type="text"
                         id="periodo"
@@ -93,7 +97,7 @@ const GenerarJustificante = () => {
                 </div>
 
                 <div className="form-group">
-                    <label htmlFor="motivo">Detalle y Motivo de la Justificación:</label>
+                    <label htmlFor="motivo">Detalle y motivo de la justificación:</label>
                     <textarea
                         id="motivo"
                         name="motivo"
@@ -105,7 +109,7 @@ const GenerarJustificante = () => {
                 </div>
                 
                 <button type="submit" className="btn-generar">
-                    Generar y Descargar PDF
+                    Generar y descargar PDF
                 </button>
             </form>
         </div>

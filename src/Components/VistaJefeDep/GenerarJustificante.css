@@ -8,7 +8,6 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     font-family: "Outfit", sans-serif;
 }
 
@@ -40,7 +39,9 @@
     color: #555;
 }
 
+/* --- AQUÍ ESTÁ EL CAMBIO --- */
 .form-group input[type="text"],
+.form-group input[type="password"], /* <--- Agregamos esto para la contraseña */
 .form-group textarea {
     width: 100%;
     padding: 12px;
@@ -48,10 +49,11 @@
     border-radius: 4px;
     box-sizing: border-box;
     font-size: 1em;
-    resize: vertical; /* Permitir redimensionar verticalmente el área de texto */
+    resize: vertical; 
     transition: border-color 0.3s;
 }
 
+/* El focus ya estaba genérico (input:focus), así que funcionará bien */
 .form-group input:focus,
 .form-group textarea:focus {
     border-color: #0069d9;
@@ -59,7 +61,6 @@
     box-shadow: 0 0 5px rgba(0, 105, 217, 0.2);
 }
 
-/* Estilo para el botón de Generar */
 .btn-generar {
     width: 100%;
     padding: 15px;
